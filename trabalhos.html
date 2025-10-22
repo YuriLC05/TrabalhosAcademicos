@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Acadêmico - Trabalhos Acadêmicos</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Barra lateral -->
+        <div class="sidebar">
+            <div class="logo-sidebar">
+                <img src="logo.svg" alt="Portal Logo">
+                <span>Portal Acadêmico</span>
+            </div>
+            <nav class="menu">
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-home"></i></a></li>
+                    <li><a href="#"><i class="fas fa-graduation-cap"></i></a></li>
+                    <li><a href="trabalhos.html" class="active"><i class="fas fa-folder"></i></a></li>
+                    <li><a href="#"><i class="fas fa-chart-line"></i></a></li>
+                    <li><a href="#"><i class="fas fa-envelope"></i></a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <!-- Conteúdo principal -->
+        <div class="main-content">
+            <!-- Cabeçalho -->
+            <header>
+                <div class="header-logo">
+                    <img src="https://via.placeholder.com/100x40/4169E1/FFFFFF?text=AcademicoPortal" alt="Portal Acadêmico Logo">
+                </div>
+                <div class="user-menu">
+                    <span>Usuário: João Silva</span>
+                    <a href="#" class="icon-link"><i class="fas fa-question-circle"></i></a>
+                    <a href="#" class="icon-link notification"><i class="fas fa-bell"></i><span class="badge">1</span></a>
+                    <a href="#" class="icon-link"><i class="fas fa-user-circle"></i></a>
+                </div>
+            </header>
+
+            <!-- Conteúdo da página -->
+            <div class="content">
+                <div class="trabalhos-container">
+                    <h1>Meus Trabalhos Acadêmicos</h1>
+                    
+                    <div class="trabalhos-tabs">
+                        <button class="tab-btn active" data-tab="pendentes">Pendentes</button>
+                        <button class="tab-btn" data-tab="entregues">Entregues</button>
+                        <button class="tab-btn" data-tab="avaliados">Avaliados</button>
+                    </div>
+                    
+                    <div class="trabalhos-content">
+                        <!-- Trabalhos Pendentes -->
+                        <div class="tab-content active" id="pendentes">
+                            <div class="trabalho-card">
+                                <div class="trabalho-header">
+                                    <h3>Análise de Sistemas Computacionais</h3>
+                                    <span class="prazo">Prazo: 25/10/2023</span>
+                                </div>
+                                <div class="trabalho-body">
+                                    <p><strong>Disciplina:</strong> Sistemas computacionais e segurança</p>
+                                    <p><strong>Professor:</strong> Carlos Mendes</p>
+                                    <p><strong>Descrição:</strong> Desenvolver uma análise detalhada sobre sistemas computacionais modernos e suas vulnerabilidades de segurança.</p>
+                                </div>
+                                <div class="trabalho-footer">
+                                    <button class="btn-primary">Entregar Trabalho</button>
+                                    <button class="btn-secondary">Ver Detalhes</button>
+                                </div>
+                            </div>
+                            
+                            <div class="trabalho-card">
+                                <div class="trabalho-header">
+                                    <h3>Projeto de API REST</h3>
+                                    <span class="prazo urgente">Prazo: 20/10/2023</span>
+                                </div>
+                                <div class="trabalho-body">
+                                    <p><strong>Disciplina:</strong> Arquitetura de sistemas API Rest</p>
+                                    <p><strong>Professor:</strong> Ana Silva</p>
+                                    <p><strong>Descrição:</strong> Implementar uma API REST completa utilizando os conceitos aprendidos em aula.</p>
+                                </div>
+                                <div class="trabalho-footer">
+                                    <button class="btn-primary">Entregar Trabalho</button>
+                                    <button class="btn-secondary">Ver Detalhes</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Trabalhos Entregues -->
+                        <div class="tab-content" id="entregues">
+                            <div class="trabalho-card">
+                                <div class="trabalho-header">
+                                    <h3>Fundamentos de Redes</h3>
+                                    <span class="status entregue">Entregue em: 10/10/2023</span>
+                                </div>
+                                <div class="trabalho-body">
+                                    <p><strong>Disciplina:</strong> Ambientes computacionais e conectividade</p>
+                                    <p><strong>Professor:</strong> Roberto Almeida</p>
+                                    <p><strong>Descrição:</strong> Estudo sobre os fundamentos de redes de computadores e protocolos de comunicação.</p>
+                                </div>
+                                <div class="trabalho-footer">
+                                    <button class="btn-secondary">Ver Detalhes</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Trabalhos Avaliados -->
+                        <div class="tab-content" id="avaliados">
+                            <div class="trabalho-card">
+                                <div class="trabalho-header">
+                                    <h3>Introdução à Programação</h3>
+                                    <span class="nota">Nota: 9.5</span>
+                                </div>
+                                <div class="trabalho-body">
+                                    <p><strong>Disciplina:</strong> Lógica de Programação</p>
+                                    <p><strong>Professor:</strong> Márcia Santos</p>
+                                    <p><strong>Feedback:</strong> Excelente trabalho! Demonstrou domínio dos conceitos básicos de programação e boa estruturação do código.</p>
+                                </div>
+                                <div class="trabalho-footer">
+                                    <button class="btn-secondary">Ver Detalhes</button>
+                                    <button class="btn-secondary">Ver Feedback</button>
+                                </div>
+                            </div>
+                            
+                            <div class="trabalho-card">
+                                <div class="trabalho-header">
+                                    <h3>Banco de Dados Relacionais</h3>
+                                    <span class="nota">Nota: 8.7</span>
+                                </div>
+                                <div class="trabalho-body">
+                                    <p><strong>Disciplina:</strong> Sistemas de Banco de Dados</p>
+                                    <p><strong>Professor:</strong> Paulo Oliveira</p>
+                                    <p><strong>Feedback:</strong> Bom trabalho na modelagem do banco de dados. Algumas melhorias poderiam ser feitas na normalização das tabelas.</p>
+                                </div>
+                                <div class="trabalho-footer">
+                                    <button class="btn-secondary">Ver Detalhes</button>
+                                    <button class="btn-secondary">Ver Feedback</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menu lateral direito (Trabalhos) -->
+        <div class="right-sidebar" id="trabalhos-menu" style="display: block;">
+            <div class="right-sidebar-header">
+                <h3>Curso</h3>
+                <p>O caminho para concluir seu curso</p>
+            </div>
+            <div class="right-sidebar-menu">
+                <ul>
+                    <li><a href="trabalhos.html" class="active">Meus Trabalhos</a></li>
+                    <li><a href="#">Artigos Científicos</a></li>
+                    <li><a href="#">TCC</a></li>
+                    <li><a href="#">Monografias</a></li>
+                    <li><a href="#">Relatórios Técnicos</a></li>
+                    <li><a href="#">Referências Bibliográficas</a></li>
+                     <li><a href="#">Orientadores</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="#">Termos de Uso</a> • 
+                <a href="#">Política de Privacidade</a> • 
+                <span>© 2023 Portal Acadêmico - Todos os direitos reservados • v.1.0.0</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

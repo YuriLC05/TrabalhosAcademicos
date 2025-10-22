@@ -1,0 +1,635 @@
+/* Estilos Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+    color: #4169E1;
+}
+
+/* Barra lateral esquerda */
+.sidebar {
+    width: 60px;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.05);
+    z-index: 10;
+}
+
+.logo-sidebar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.logo-sidebar span {
+    font-size: 10px;
+    color: #4169E1;
+    margin-top: 5px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.menu ul li a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    color: #666;
+    transition: all 0.3s;
+}
+
+.menu ul li a:hover {
+    background-color: #f0f0f0;
+    color: #4169E1;
+}
+
+/* Conteúdo principal */
+.main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background-color: #f5f5f5;
+}
+
+/* Cabeçalho */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.header-logo img {
+    height: 40px;
+}
+
+.user-menu {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.user-menu span {
+    font-size: 14px;
+    color: #666;
+}
+
+.icon-link {
+    color: #666;
+    font-size: 18px;
+    position: relative;
+}
+
+.notification .badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: #FF4081;
+    color: white;
+    font-size: 10px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Conteúdo da página */
+.content {
+    padding: 20px;
+    overflow-y: auto;
+}
+
+/* Seção de boas-vindas */
+.welcome-section h1 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.date-info {
+    margin-bottom: 20px;
+    color: #666;
+    font-size: 14px;
+}
+
+.date-info a {
+    color: #4169E1;
+}
+
+/* Card de compromisso */
+.commitment-card {
+    display: flex;
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.card-icon {
+    background-color: #E6F7FF;
+    width: 60px;
+    height: 60px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 20px;
+    color: #0066CC;
+    font-size: 24px;
+}
+
+.card-content h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.card-content p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 5px;
+}
+
+.time-badge {
+    display: inline-block;
+    background-color: #F5F5F5;
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.btn-primary {
+    background-color: #4169E1;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-primary:hover {
+    background-color: #7B1FA2;
+}
+
+/* Seção de continuação */
+.continue-section h2 {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.course-card {
+    display: flex;
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.course-icon {
+    background-color: #F0F4FF;
+    width: 60px;
+    height: 60px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 20px;
+    color: #3F51B5;
+    font-size: 24px;
+}
+
+.course-content h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.course-content p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.progress-bar {
+    height: 6px;
+    background-color: #E0E0E0;
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.progress {
+    height: 100%;
+    background-color: #4169E1;
+}
+
+/* Seção de UCs */
+.uc-section h2 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.link-small {
+    font-size: 14px;
+    font-weight: normal;
+    margin-left: 5px;
+}
+
+.mentoria-banner {
+    margin-bottom: 20px;
+}
+
+.mentoria-banner img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.uc-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    margin-bottom: 24px;
+}
+
+.uc-card {
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.uc-card-header {
+    min-height: 84px;
+    display: flex;
+    align-items: flex-end;
+    padding: 10px;
+    position: relative;
+}
+
+.uc-card-header.teorica {
+    background-color: #E6F7FF;
+}
+
+.uc-card-header.pratica {
+    background-color: #FFF0F5;
+}
+
+.uc-type {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    font-size: 12px;
+    font-weight: bold;
+    color: #666;
+}
+
+.uc-card-content {
+    padding: 20px;
+}
+
+.uc-card-content h4 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.uc-card-content p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 5px;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 5px;
+    font-size: 12px;
+    color: #666;
+}
+
+.uc-actions {
+    display: flex;
+    justify-content: flex-start;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-top: 14px;
+}
+
+.uc-actions a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 12px;
+    color: #666;
+    text-align: center;
+}
+
+.uc-actions a i {
+     font-size: 18px;
+     margin-bottom: 5px;
+     color: #4169E1;
+}
+
+/* Seção de cursos recomendados */
+.recommended-courses h2 {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.course-item {
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+.course-item img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.course-title {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: rgba(255, 107, 139, 0.9);
+    color: white;
+    padding: 10px;
+}
+
+.course-title h4 {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Menu lateral direito */
+.right-sidebar {
+    width: 250px;
+    background-color: #fff;
+    border-left: 1px solid #eee;
+    padding: 20px;
+    display: none;
+}
+
+.right-sidebar-header h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.right-sidebar-header p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.right-sidebar-menu ul {
+    list-style: none;
+}
+
+.right-sidebar-menu ul li {
+    margin-bottom: 10px;
+}
+
+.right-sidebar-menu ul li a {
+    color: #333;
+    font-size: 14px;
+    display: block;
+    padding: 5px 0;
+    transition: all 0.3s;
+}
+
+.right-sidebar-menu ul li a:hover,
+.right-sidebar-menu ul li a.active {
+    color: #4169E1;
+}
+
+/* Rodapé */
+footer {
+    background-color: #fff;
+    padding: 15px 20px;
+    border-top: 1px solid #eee;
+    text-align: center;
+}
+
+.footer-links {
+    font-size: 12px;
+    color: #666;
+}
+
+.footer-links a {
+    color: #666;
+}
+
+/* Estilos para a página de Trabalhos */
+.trabalhos-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.trabalhos-container h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.trabalhos-tabs {
+    display: flex;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+.tab-btn {
+    padding: 10px 20px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    color: #666;
+    position: relative;
+}
+
+.tab-btn.active {
+    color: #4169E1;
+    font-weight: 500;
+}
+
+.tab-btn.active::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: #4169E1;
+}
+
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+.trabalho-card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+.trabalho-header {
+    padding: 15px 20px;
+    background-color: #f9f9f9;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.trabalho-header h3 {
+    font-size: 16px;
+    margin: 0;
+}
+
+.prazo {
+    font-size: 14px;
+    color: #666;
+}
+
+.prazo.urgente {
+    color: #f44336;
+    font-weight: 500;
+}
+
+.status {
+    font-size: 14px;
+    color: #4CAF50;
+}
+
+.nota {
+    font-size: 14px;
+    color: #2196F3;
+    font-weight: 500;
+}
+
+.trabalho-body {
+    padding: 15px 20px;
+}
+
+.trabalho-body p {
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.trabalho-footer {
+    padding: 15px 20px;
+    border-top: 1px solid #eee;
+    display: flex;
+    gap: 10px;
+}
+
+.btn-secondary {
+    background-color: #f5f5f5;
+    color: #333;
+    border: 1px solid #ddd;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-secondary:hover {
+    background-color: #e0e0e0;
+}
+
+.menu ul li a.active {
+    background-color: #f0f0f0;
+    color: #4169E1;
+}
+
+/* Responsividade */
+@media (min-width: 1024px) {
+    .right-sidebar {
+        display: block;
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+    
+    .sidebar {
+        width: 100%;
+        height: 60px;
+        flex-direction: row;
+        padding: 0 20px;
+    }
+    
+    .logo-sidebar {
+        flex-direction: row;
+        margin-bottom: 0;
+        margin-right: 20px;
+    }
+    
+    .menu ul {
+        flex-direction: row;
+    }
+    
+    .uc-actions {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    
+    .course-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .trabalhos-tabs {
+        overflow-x: auto;
+    }
+}
